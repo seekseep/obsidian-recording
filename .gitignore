@@ -1,0 +1,2 @@
+# A scenario is written for one video and not kept.
+scenarios/*.spec.ts
